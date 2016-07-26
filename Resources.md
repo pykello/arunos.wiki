@@ -5,3 +5,6 @@
  * https://github.com/fjullien/barebox/blob/afe1145be41fc34cebef2be0f697641e7564548f/drivers/mci/mci-bcm2835.c
  * https://www.raspberrypi.org/forums/viewtopic.php?f=72&t=56361
 
+
+## Notes
+ * http://www.eecs.wsu.edu/~cs460/
